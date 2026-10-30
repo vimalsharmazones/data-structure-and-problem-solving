@@ -3,6 +3,8 @@ package Java.Interview;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.stream.Collector;
+import java.util.stream.Collectors;
 
 public class FindFirstNonRepeatingChar {
     public static void main(String[] args) {
@@ -10,49 +12,49 @@ public class FindFirstNonRepeatingChar {
 
         FirstNonRepeating firstNonRepeating = new FirstNonRepeating();
 
-        firstNonRepeating.usingLinkedHashMap(word);
-        firstNonRepeating.usingHashMap(word);
+        firstNonRepeating.usingStream(word);
+        firstNonRepeating.usingStreamNHashMap(word);
 
     }
 }
 
 class FirstNonRepeating {
 
-    public void usingHashMap(String str) {
-        System.out.println("HashMap");
-        char[] charArray = str.toCharArray();
+    public void usingStream(String str) {
 
-        Map<Character, Integer> map = new HashMap<>();
+        Map<Character, Long> map = str.chars().mapToObj(ch -> (char) ch)
+                .collect(
+                        Collectors.groupingBy(
+                                ch -> ch,
+                                LinkedHashMap::new,
+                                Collectors.counting()));
 
-        for (char ch : charArray) {
-            map.put(ch, map.getOrDefault(ch, 0) + 1);
-        }
+        for (Map.Entry<Character, Long> entry : map.entrySet()) {
 
-        for (int i = 0; i < charArray.length; i++) {
-            char ch = charArray[i];
-
-            if (map.get(ch) == 1) {
-                System.out.println("First Non Repeating char: " + ch);
-                break;
-            }
-        }
-    }
-
-    public void usingLinkedHashMap(String str) {
-        System.out.println("LinkedHashMap");
-        char[] charArray = str.toCharArray();
-
-        Map<Character, Integer> linkedHashMap = new LinkedHashMap<>();
-
-        for (Character ch : charArray) {
-            linkedHashMap.put(ch, linkedHashMap.getOrDefault(ch, 0) + 1);
-        }
-
-        for (Map.Entry<Character, Integer> entry : linkedHashMap.entrySet()) {
             if (entry.getValue() == 1) {
-                System.out.println(entry.getKey());
+                System.out.println("Firstttt: " + entry.getKey());
                 break;
             }
         }
+
     }
+
+    public void usingStreamNHashMap(String str) {
+
+        Map<Character, Long> map = str.chars()
+                .mapToObj(ch -> (char) ch)
+                .collect(
+                        Collectors.groupingBy(
+                                ch -> ch,
+                                Collectors.counting()));
+
+        for (char ch : str.toCharArray()) {
+            if (map.get(ch) == 1) {
+                System.out.println("First :" + ch);
+                break;
+            }
+        }
+
+    }
+
 }
