@@ -1,0 +1,122 @@
+Java Coding Interview Questions
+
+
+A. String Manipulation
+1. Reverse a string without using reverse().
+2. Reverse each word in a sentence without changing the word order.
+3. Check whether a string is a palindrome.
+4. Check whether two strings are anagrams.
+5. Count the frequency of each character in a string.
+6. Find the first non-repeating character.
+7. Find the first repeating character.
+8. Find all duplicate characters in a string.
+9. Remove duplicate characters while preserving the original order.
+10. Count the frequency of each word in a sentence.
+11. Find the longest word in a sentence.
+12. Find the longest substring without repeating characters.
+13. Check whether one string is a rotation of another.
+14. Compress a string (aaabbcccc → a3b2c4).
+15. Reverse the order of words in a sentence.
+
+
+B. Arrays and Numbers
+16. Find the minimum and maximum elements in an array.
+17. Find the second-largest distinct element in an array.
+18. Find the nth-largest distinct element in an array.
+19. Find duplicate elements in an array.
+20. Remove duplicate elements from an array.
+21. Find the missing number in an array containing numbers from 1 to N.
+22. Find all pairs whose sum equals a given target (Two Sum).
+23. Find all triplets whose sum equals a given target (Three Sum).
+24. Move all zeros to the end of an array.
+25. Separate even and odd numbers in an array.
+26. Merge two sorted arrays.
+27. Find the intersection of two arrays.
+28. Find the union of two arrays.
+29. Rotate an array by K positions.
+30. Find the maximum sum of a contiguous subarray.
+31. Find the majority element in an array.
+32. Generate the Fibonacci series.
+33. Check whether a number is prime.
+34. Check whether a number is an Armstrong number.
+35. Find the factorial of a number using iteration and recursion.
+
+
+C. Collections and Stream API
+36. Convert a List into a Map.
+37. Convert a Map into a List.
+38. Remove duplicates from a List while preserving insertion order.
+39. Find the frequency of each element in a List.
+40. Sort a Map by its keys.
+41. Sort a Map by its values.
+42. Find duplicate elements using Stream API.
+43. Find the second-highest number using Stream API.
+44. Partition numbers into even and odd groups.
+45. Flatten a nested list using flatMap().
+46. Merge two maps and handle duplicate keys.
+47. Group strings by their length.
+48. Group strings that are anagrams.
+49. Find the top K most frequently occurring elements.
+50. Find common elements between two lists.
+
+
+D. Employee-Based Stream API Questions
+51. Group employees by department.
+52. Count employees in each department.
+53. Find the average salary in each department.
+54. Find the highest-paid employee in each department.
+55. Find the nth-highest salary in each department.
+56. Find the top two highest-paid employees in each department.
+57. Find employees earning more than their department's average salary.
+58. Find employees who share the same salary.
+59. Find the department with the highest average salary.
+60. Sort employees by multiple properties using Comparator.
+
+
+E. Java Fundamentals and OOP
+61. Create an immutable class containing a List and a Map.
+62. Create an immutable object using a Java record.
+63. Create a Singleton class.
+64. Create a thread-safe Singleton class.
+65. Demonstrate and resolve the Diamond Problem.
+66. Implement shallow cloning and deep cloning.
+67. Override equals() and hashCode() correctly.
+68. Create a custom object that can be used as a HashMap key.
+69. Create a custom functional interface.
+70. Create a custom checked and unchecked exception.
+71. Create a generic class and a generic method.
+72. Implement the Factory Design Pattern.
+73. Implement the Builder Design Pattern.
+74. Implement the Strategy Design Pattern.
+75. Implement the Observer Design Pattern.
+
+
+F. Multithreading and Concurrency
+76. Create a thread using Thread, Runnable and Callable.
+77. Create a thread-safe counter.
+78. Demonstrate and resolve a race condition.
+79. Print odd and even numbers using two separate threads.
+80. Print numbers sequentially using three threads.
+81. Implement the Producer-Consumer problem using BlockingQueue.
+82. Demonstrate a deadlock and prevent it.
+83. Execute multiple tasks using ExecutorService.
+84. Execute independent tasks in parallel using CompletableFuture.
+85. Combine the results of multiple CompletableFuture tasks.
+86. Implement thread synchronization using ReentrantLock.
+87. Limit concurrent thread access using Semaphore.
+88. Create thread-specific data using ThreadLocal.
+
+
+G. Data Structures and Practical Implementation
+89. Check whether parentheses are balanced using a stack.
+90. Implement a stack using queues.
+91. Implement a queue using stacks.
+92. Reverse a singly linked list.
+93. Detect a cycle in a linked list.
+94. Find the middle element of a linked list.
+95. Implement binary search.
+96. Implement an LRU Cache using LinkedHashMap.
+97. Implement a simple custom ArrayList.
+98. Implement a simple custom HashMap.
+99. Implement a thread-safe in-memory cache.
+100. Implement a simple rate limiter.
