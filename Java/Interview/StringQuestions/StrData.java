@@ -50,8 +50,12 @@ public class StrData {
  * 2. Find the First Non-Repeating Character
  * 3. Count the Occurrences of Each Character
  * 4. Remove Duplicate Characters While Preserving Order
+ * - Set
+ * - StringBuilder
  * 5. Check Whether Two Strings Are Anagrams
  * 6. Find the Longest Substring Without Repeating Characters
  * 7. Find the Longest Palindromic Substring
+ * 8. Move all Zero to Right/Left
+ * 9. Remove consecutive Duplicate Characters While Preserving Order
  */
 // 3. Sort Strings by Length

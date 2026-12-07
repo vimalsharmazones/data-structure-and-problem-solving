@@ -24,12 +24,11 @@ public class SumPair {
             set.add(first);
         }
 
-        output.stream().forEach((outputArray) -> {
-            Arrays.stream(outputArray).forEach(System.out::print);
-            System.out.println();
-        });
+        output.stream()
+                .forEach((outputArray) -> {
+                    Arrays.stream(outputArray).forEach(System.out::print);
+                    System.out.println();
+                });
 
     }
 }
-
-

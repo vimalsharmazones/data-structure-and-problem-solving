@@ -10,7 +10,7 @@ public class CountVowels {
 
                 String[] words = { "SpringBoot", "Java", "aaee", "o", "e", "Microservices", "eeeeeeeeee", "Java8" };
 
-                Map<Character, Long> map = Arrays.asList(words).stream()
+                Map<Character, Long> map = Arrays.stream(words)
                                 .flatMap((word) -> word.chars().mapToObj((ch) -> Character.toLowerCase((char) ch)))
                                 .filter((ch) -> "aeiou".indexOf(ch) != -1)
                                 .collect(
@@ -24,7 +24,7 @@ public class CountVowels {
                 // - Processes characters directly from individual words.
                 // - Expresses the transformation naturally using flatMap().
 
-                Arrays.asList(words).stream()
+                Arrays.stream(words)
                                 .collect(Collectors.joining(""))
                                 .chars()
                                 .mapToObj((ch) -> (char) ch)
