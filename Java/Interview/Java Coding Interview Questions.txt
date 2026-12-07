@@ -11,6 +11,8 @@ A. String Manipulation
 7. Find the first repeating character.
 8. Find all duplicate characters in a string.
 9. Remove duplicate characters while preserving the original order.
+    - Stream
+    - Set
 10. Count the frequency of each word in a sentence.
 11. Find the longest word in a sentence.
 12. Find the longest substring without repeating characters.
