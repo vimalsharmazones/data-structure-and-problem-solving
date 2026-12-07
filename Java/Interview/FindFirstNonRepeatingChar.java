@@ -15,6 +15,19 @@ public class FindFirstNonRepeatingChar {
         firstNonRepeating.usingStream(word);
         firstNonRepeating.usingStreamNHashMap(word);
 
+        int[] frequency = new int[26];
+
+        for (char ch : word.toCharArray()) {
+            frequency[ch - 'a']++;
+        }
+
+        for (char ch : word.toCharArray()) {
+            if (frequency[ch - 'a'] == 1) {
+                System.out.println(ch);
+                break;
+            }
+        }
+
     }
 }
 

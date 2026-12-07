@@ -3,26 +3,47 @@ package Java.Interview.StringQuestions;
 public class ReverseEachWord {
     public static void main(String[] args) {
 
-        String str = "Hello, how are you? Nice. Nice to meet you";
+        String sentence = "Hello, how are you? Nice. Nice to meet you";
+        String separator = ", .?";
 
-        StringBuilder sb = new StringBuilder();
-        StringBuilder word = new StringBuilder();
+        StringBuilder wordReversed = new StringBuilder();
+        StringBuilder sentenceReversed = new StringBuilder();
 
-        for (int i = 0; i < str.length(); i++) {
-            char ch = str.charAt(i);
+        for (int i = 0; i < sentence.length(); i++) {
+            char ch = sentence.charAt(i);
 
-            if (",. ?".indexOf(ch) != -1) {
-                sb.append(word.reverse());
-                word.setLength(0);
-                sb.append(ch);
-            } else {
-                word.append(ch);
+            if (separator.indexOf(ch) != -1) {
+                sentenceReversed.append(wordReversed.reverse());
+                wordReversed.setLength(0);
+                sentenceReversed.append(ch);
+            } else
+                wordReversed.append(ch);
+        }
+
+        sentenceReversed.append(wordReversed.reverse());
+        System.out.println(sentenceReversed);
+
+        char[] chars = sentence.toCharArray();
+        int start = 0;
+
+        for (int i = 0; i <= chars.length; i++) {
+
+            if (i == chars.length || separator.indexOf(chars[i]) != -1) {
+
+                int left = start;
+                int right = i - 1;
+
+                while (left < right) {
+                    char temp = chars[left];
+                    chars[left++] = chars[right];
+                    chars[right--] = temp;
+                }
+
+                start = i + 1;
             }
         }
 
-        sb.append(word.reverse());
-
-        System.out.println(sb.toString());
+        System.out.println(new String(chars));
 
     }
 }

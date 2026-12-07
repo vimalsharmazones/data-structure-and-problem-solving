@@ -19,11 +19,6 @@ public class CountVowels {
                                                                 Collectors.counting()));
                 System.out.println(map);
 
-                // Advantages
-                // - Avoids creating an intermediate concatenated string.
-                // - Processes characters directly from individual words.
-                // - Expresses the transformation naturally using flatMap().
-
                 Arrays.stream(words)
                                 .collect(Collectors.joining(""))
                                 .chars()
@@ -31,10 +26,5 @@ public class CountVowels {
                                 .filter((ch) -> "aeiou".indexOf(ch) != -1)
                                 .collect(Collectors.groupingBy((ch) -> ch, Collectors.counting()));
 
-                // Disadvantages
-                // - Creates an intermediate concatenated String.
-                // - Requires additional memory for that string.
-                // - The concatenation is unnecessary when the goal is simply to count
-                // characters.
         }
 }
