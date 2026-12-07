@@ -1,7 +1,5 @@
 package Java.Interview.StringQuestions;
 
-import java.util.List;
-
 public class StrData {
     public static String sentence = "Hello, how are you? Nice. Nice to meet you";
     public static String[] words = { "SpringBoot", "Java", "aaee", "o", "e", "Microservices", "eeeeeeeeee", "Java8" };

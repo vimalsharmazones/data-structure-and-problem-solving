@@ -1,8 +1,5 @@
 package Java.LeetCodeInJava.Easy;
 
-import java.util.ArrayDeque;
-import java.util.Queue;
-
 import Java.utils.TreeNode;
 
 public class LeetCode_104 {

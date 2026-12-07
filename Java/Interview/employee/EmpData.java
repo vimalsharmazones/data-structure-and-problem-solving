@@ -1,7 +1,6 @@
 package Java.Interview.employee;
 
 import java.util.List;
-import java.util.Map;
 
 public class EmpData {
     public static List<Employee> employees = List.of(
