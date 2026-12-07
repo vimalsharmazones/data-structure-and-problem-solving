@@ -20,7 +20,7 @@ public class MoveAllZerosToLeft {
             input1[i] = 0;
         }
 
-        Arrays.stream(input1).forEach(System.out::print);
+        System.out.println(Arrays.toString(input1));
 
         int[] input2 = { 0, 1, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6, 0, 9, 0, 10, 0, 0, 0 };
         int index2 = input2.length - 1;
@@ -36,7 +36,6 @@ public class MoveAllZerosToLeft {
             input2[i] = 0;
         }
 
-        System.out.println();
-        Arrays.stream(input2).forEach(System.out::print);
+        System.out.println(Arrays.toString(input2));
     }
 }
