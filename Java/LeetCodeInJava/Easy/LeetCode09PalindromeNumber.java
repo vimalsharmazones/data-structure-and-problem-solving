@@ -1,4 +1,4 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 public class LeetCode09PalindromeNumber {
     public boolean isPalindrome(int x) {

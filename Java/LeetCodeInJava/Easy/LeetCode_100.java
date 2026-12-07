@@ -1,6 +1,6 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
-import utils.TreeNode;
+import Java.utils.TreeNode;
 
 public class LeetCode_100 {
     public boolean isSameTree(TreeNode p, TreeNode q) {

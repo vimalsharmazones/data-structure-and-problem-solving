@@ -1,4 +1,4 @@
-package utils;
+package Java.utils;
 
 public class TreeNode {
     public int val;

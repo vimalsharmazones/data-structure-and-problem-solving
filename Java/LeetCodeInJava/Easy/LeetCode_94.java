@@ -1,9 +1,9 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import utils.TreeNode;
+import Java.utils.TreeNode;
 
 public class LeetCode_94 {
     public List<Integer> inorderTraversal(TreeNode root) {

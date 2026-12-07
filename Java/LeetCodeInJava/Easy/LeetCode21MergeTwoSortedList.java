@@ -1,6 +1,6 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
-import utils.ListNode;
+import Java.utils.ListNode;
 
 public class LeetCode21MergeTwoSortedList {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {

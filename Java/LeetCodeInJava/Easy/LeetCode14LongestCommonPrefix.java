@@ -1,4 +1,4 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 public class LeetCode14LongestCommonPrefix {
     public String longestCommonPrefix(String[] strs) {

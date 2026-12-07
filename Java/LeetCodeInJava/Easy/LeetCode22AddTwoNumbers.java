@@ -1,6 +1,6 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
-import utils.ListNode;
+import Java.utils.ListNode;
 
 /**
  * Definition for singly-linked list.

@@ -1,4 +1,4 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 public class LeetCode03LongestSubstringWithoutRepeatingCharacters {
     public static void main(String[] args) {

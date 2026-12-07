@@ -1,4 +1,4 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 import java.util.Arrays;
 import java.util.HashMap;

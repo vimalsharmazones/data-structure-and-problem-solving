@@ -1,4 +1,4 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 public class LeetCode26RemoveDuplicatesFromSortedArray {
 

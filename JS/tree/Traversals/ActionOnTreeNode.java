@@ -1,6 +1,6 @@
-package tree.Traversals;
+package JS.tree.Traversals;
 
-import utils.TreeNode;
+import Java.utils.TreeNode;
 
 @FunctionalInterface
 public interface ActionOnTreeNode {

@@ -1,4 +1,4 @@
-package sortingAlgo;
+package Java.Sorting;
 
 public class BinarySearch {
 

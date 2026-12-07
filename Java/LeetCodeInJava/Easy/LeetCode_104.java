@@ -1,9 +1,9 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 import java.util.ArrayDeque;
 import java.util.Queue;
 
-import utils.TreeNode;
+import Java.utils.TreeNode;
 
 public class LeetCode_104 {
     public int maxDepth(TreeNode root) {

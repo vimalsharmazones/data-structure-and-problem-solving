@@ -1,4 +1,4 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 import java.util.ArrayDeque;
 import java.util.Deque;

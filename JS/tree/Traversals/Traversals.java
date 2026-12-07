@@ -1,10 +1,10 @@
-package tree.Traversals;
+package JS.tree.Traversals;
 
 import java.util.ArrayDeque;
 import java.util.Queue;
 
-import utils.TreeDummyData;
-import utils.TreeNode;
+import Java.utils.TreeDummyData;
+import Java.utils.TreeNode;
 
 public class Traversals {
 

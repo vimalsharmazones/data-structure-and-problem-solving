@@ -1,9 +1,9 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import utils.Print;
+import Java.utils.Print;
 
 public class LeetCode_118 {
     public static List<List<Integer>> generate(int numRows) {

@@ -1,5 +1,7 @@
 {
   "chat.disableAIFeatures": true,
   "editor.formatOnSave": true,
-  "java.debug.settings.onBuildFailureProceed": true
+  "java.project.sourcePaths": ["."],
+  "java.project.outputPath": "build/java",
+  "java.debug.settings.onBuildFailureProceed": false
 }

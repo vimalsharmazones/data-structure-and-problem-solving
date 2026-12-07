@@ -1,6 +1,6 @@
-package Easy;
+package Java.LeetCodeInJava.Easy;
 
-import utils.ListNode;
+import Java.utils.ListNode;
 
 public class LeetCode_83 {
     public ListNode deleteDuplicates(ListNode head) {
