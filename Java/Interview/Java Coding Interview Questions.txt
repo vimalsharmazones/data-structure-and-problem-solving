@@ -30,6 +30,8 @@ B. Arrays and Numbers
     - TreeSet
     - Regular sort
 19. Find duplicate elements in an array.
+    - Stream
+    - Loop
 20. Remove duplicate elements from an array.
 21. Find the missing number in an array containing numbers from 1 to N.
 22. Find all pairs whose sum equals a given target (Two Sum).
