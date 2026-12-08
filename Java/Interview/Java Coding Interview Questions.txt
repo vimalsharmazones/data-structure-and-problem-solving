@@ -27,6 +27,8 @@ B. Arrays and Numbers
 16. Find the minimum and maximum elements in an array.
 17. Find the second-largest distinct element in an array.
 18. Find the nth-largest distinct element in an array.
+    - TreeSet
+    - Regular sort
 19. Find duplicate elements in an array.
 20. Remove duplicate elements from an array.
 21. Find the missing number in an array containing numbers from 1 to N.

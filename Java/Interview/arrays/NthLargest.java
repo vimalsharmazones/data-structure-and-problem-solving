@@ -35,7 +35,7 @@ public class NthLargest {
         }
 
         if (set.size() == n) {
-            System.out.println(set.first()); // 8
+            System.out.println(set.first());
         }
 
     }
