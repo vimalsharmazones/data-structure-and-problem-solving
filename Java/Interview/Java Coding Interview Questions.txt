@@ -15,11 +15,13 @@ A. String Manipulation
     - Set
 10. Count the frequency of each word in a sentence.
 11. Find the longest word in a sentence.
+    - Loop
+    - Stream
 12. Find the longest substring without repeating characters.
 13. Check whether one string is a rotation of another.
 14. Compress a string (aaabbcccc → a3b2c4).
 15. Reverse the order of words in a sentence.
-
+    - Collections
 
 B. Arrays and Numbers
 16. Find the minimum and maximum elements in an array.
