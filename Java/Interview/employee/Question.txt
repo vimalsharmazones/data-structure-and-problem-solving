@@ -7,14 +7,18 @@
  * 1. Find all employees whose salary is greater than ₹75,000.
  * - Employee objects
  * - Employee names
- * 2. Find all distinct department names. (New)
+ * 2. Find all distinct department names.
  * 3. Find employees belonging to a specific department whose salary exceeds
  * ₹75,000.
  * 4. Find the minimum and maximum salary among all employees.
- * 5. Check whether: (New)
+    - Premitive Stream
+    - Regular Stream - Employee Object
+    - Collections utility
+ * 5. Check whether:
  * - Any employee earns more than ₹1,00,000.
  * - All employees earn more than ₹30,000.
  * - No employee earns less than ₹20,000.
+
  * B. Sorting and Comparator
  * Concepts: sorted(), Comparator.comparing(), comparingDouble(), reversed(),
  * thenComparing()
@@ -22,21 +26,24 @@
  * by name in ascending order.
  * 7. Sort employees by department in alphabetical order, then by age in
  * descending order.
- * 8. Sort employees by gender, then by salary in descending order, and finally
- * by name in ascending order.
- * 9. Find the nth-highest distinct salary among all employees. (New)
+ * 9. Find the nth-highest distinct salary among all employees.
+   - Premitive Stream
+   - Regular Stream
+
  * C. Basic Grouping and Partitioning
  * Concepts: groupingBy(), partitioningBy(), mapping(), counting()
  * 10. Group employees by department.
  * - Employee objects
  * - Employee names
  * - Employee count
+   - GET ALL Three in a single Stream using record
  * 11. Group employees by department and then by age.
  * 12. Find employees department-wise whose salary is greater than ₹75,000.
  * 13. Group employees having the same salary and return only groups containing
  * multiple employees.
  * 14. Partition employees into two groups based on whether their salary exceeds
- * ₹75,000. (New)
+ * ₹75,000.
+
  * D. Grouping with Aggregation
  * Concepts: averagingDouble(), summingDouble(), summarizingDouble(), minBy(),
  * maxBy()
@@ -53,17 +60,22 @@
  * - Employee name
  * 19. Find the youngest employee in each department.
  * 20. Find the highest-paid male employee in each department using equals().
+      - only department with male
+      - All department irrespective of male
  * 21. Find the highest-paid employee by gender in each department.
+
  * E. Grouping with Advanced Downstream Collectors
  * Concepts: collectingAndThen(), filtering(), mapping(), limit(), skip(),
  * teeing()
  * 22. Find the top two highest-paid employees in each department.
  * 23. Find the nth-highest distinct salary in each department.
  * 24. Group employees by department and filter employees earning more than
- * ₹75,000 while retaining departments with no matching employees. (New)
+ * ₹75,000 while retaining departments with no matching employees.
+
  * 25. Find both the youngest and highest-paid employee in each department using
- * a single downstream collector. (New)
+ * a single downstream collector.
  * F. Filtering and Sorting Aggregated Results
+
  * Concepts: Map.Entry, entrySet(), comparingByValue(), toMap()
  * 26. Find departments where the average salary exceeds ₹75,000.
  * 27. Find departments having at least two employees earning more than ₹80,000.
@@ -73,6 +85,7 @@
  * 28. Find the department with the highest total salary expenditure.
  * 29. Find the department with the second-highest average salary.
  * 30. Find the top two departments by average salary.
+
  * G. Multiple Stream Operations and Calculations
  * Concepts: Multiple stream pipelines, intermediate maps, nested grouping,
  * percentage calculation.
@@ -83,10 +96,11 @@
  * 32. Find employees whose salaries are above both their department's average
  * salary and the overall average salary.
  * 33. Find the gender percentage in each department.
+
  * H. Remaining Important Stream Concepts
  * These additional questions cover important Stream API concepts that are
  * missing from your original list.
- * 34. Calculate the total salary of all employees using reduce(). (New)
+ * 34. Calculate the total salary of all employees using reduce().
  * 35. Convert a nested Map<String, List<Employee>> into a single list of
  * employees using flatMap(). (New)
  * 36. Convert the employee list into a map using employee ID as the key and
