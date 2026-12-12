@@ -1,6 +1,8 @@
 package Java.Interview.employee;
 
-public class Employee {
+import java.util.Comparator;
+
+public class Employee implements Comparable<Employee> {
     private int id;
     private String name;
     private String department;
@@ -46,4 +48,18 @@ public class Employee {
     public String toString() {
         return name + " - " + department + " - " + salary + " - " + age;
     }
+
+    @Override
+    public int compareTo(Employee e) {
+        return Integer.compare(this.id, e.id);
+    }
 }
+
+class SalaryComparator implements Comparator<Employee> {
+    @Override
+    public int compare(Employee e1, Employee e2) {
+        return Double.compare(e1.getSalary(), e2.getSalary());
+    }
+}
+
+

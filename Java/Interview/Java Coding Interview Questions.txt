@@ -68,19 +68,6 @@ C. Collections and Stream API
 50. Find common elements between two lists.
 
 
-D. Employee-Based Stream API Questions
-51. Group employees by department.
-52. Count employees in each department.
-53. Find the average salary in each department.
-54. Find the highest-paid employee in each department.
-55. Find the nth-highest salary in each department.
-56. Find the top two highest-paid employees in each department.
-57. Find employees earning more than their department's average salary.
-58. Find employees who share the same salary.
-59. Find the department with the highest average salary.
-60. Sort employees by multiple properties using Comparator.
-
-
 E. Java Fundamentals and OOP
 61. Create an immutable class containing a List and a Map.
 62. Create an immutable object using a Java record.
@@ -128,3 +115,13 @@ G. Data Structures and Practical Implementation
 98. Implement a simple custom HashMap.
 99. Implement a thread-safe in-memory cache.
 100. Implement a simple rate limiter.
+
+
+
+
+
+
+
+
+
+
